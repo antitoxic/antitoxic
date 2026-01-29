@@ -1,15 +1,16 @@
 ### Hi there 👋
 
 I am the lead maintainer of [the Breakproof base monorepo](https://github.com/YotpoLtd/breakproof-base-monorepo) and have
-[some open source projects looking for funding](https://github.com/antitoxic?tab=repositories&q=pinned&type=&language=&sort=)
+[some more open source projects looking for funding](https://github.com/antitoxic?tab=repositories&q=pinned&type=&language=&sort=)
 😇 but otherwise:
 
 - 💬 **Ask me** about:
   - **Composable UI/Frontend** project architecture
   - **Achievable upgrades & migrations** of legacy codebases (_living with different tech stacks and transitioning from one to another_)
-  - **DevX** (_developer experience_)
+  - **DevX** (_developer experience_) & AIx (_agentic "devx"_)
   - UI/Frontend **project setup** (_from scratch, w/o using generators like CRA_)
   - **TypeScript** & build process in general
+  - **SSR** & **@tanstack/\*** universe, expert in Tanstack Start
   - **Micro-frontends** & **Module federation**
   - **monorepo** management (_even for projects with different runtimes_)
   - **Visual** testing (_doing it right is not easy_)
