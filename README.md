@@ -1,48 +1,39 @@
-### Hi there 👋
+# Hi, I’m Anton Stoychev 👋
 
-I am the lead maintainer of [the Breakproof base monorepo](https://github.com/YotpoLtd/breakproof-base-monorepo) and have
-[some more open source projects looking for funding](https://github.com/antitoxic?tab=repositories&q=pinned&type=&language=&sort=)
-😇 but otherwise:
+**Staff software engineer · Automated software delivery · Frontend platforms**
 
-- 💬 **Ask me** about:
-  - **Composable UI/Frontend** project architecture
-  - **Achievable upgrades & migrations** of legacy codebases (_living with different tech stacks and transitioning from one to another_)
-  - **DevX** (_developer experience_) & AIx (_agentic "devx"_)
-  - UI/Frontend **project setup** (_from scratch, w/o using generators like CRA_)
-  - **TypeScript** & build process in general
-  - **SSR** & **@tanstack/\*** universe, expert in Tanstack Start
-  - **Micro-frontends** & **Module federation**
-  - **monorepo** management (_even for projects with different runtimes_)
-  - **Visual** testing (_doing it right is not easy_)
-  - [Jamstack](https://jamstack.org/) (_it's not dead!_)
-  - **React**
-  — **State management**: (_all of observables, reactive state, serializable stores, ..._)
-  - civic hacking
-  - [Sanity.js](https://www.sanity.io/)
-- ❤️ I **enjoy** making good software and a mix of japandi+mediterranean
-  interior design.
-- 🎯 My **focus** is making things simpler, understandable, minimalistic,
-  reusable; **while not requiring product development to stop**.
-- 👯 I’m looking to **collaborate** on starting local small businesses
-- 📫 **Reach me** @ [LinkedIn](https://www.linkedin.com/in/antonstoychev/)
-  (_since I don't use other social networks_)
+**When can a pull request merge on its own, and when should a person take a closer look?**
 
-Proud ex-member of [Obshtestvo.bg](https://www.obshtestvo.bg/)
+At Yotpo, I built checks that use the dependency graph to assess the impact of a change and verify code review coverage. Our team’s AI-assisted pipeline used those checks to merge hundreds of low-risk pull requests automatically.
 
-### ⚖️ My Core Principles in Software development
-- Tools & frameworks are coming and going all the time, what's eternal is **the need to move from one version to another or one tool to another**
-- The way to **avoid a dying codebase is to make it composable** and its pieces **swappable**
-- Developers should have **direct access to configure the underlyng tools** used in their development, not to be hidden through layers of abstractions and meta-configuration
-- Developers must be aware of **what their project dependencies mean** for the final code they deploy
-- **Code editors are first-class runtime environments for tools** & we need to care about them
-- A big part of advancing technical skills is understanding the underlying platforms, their capabilities & limitations
-- A big part of being a good developer is caring about how well can your code be understood, edited & debugged by others
-- A big part of any job is to understand others & share a common goal
-- Companies developing software should have a **common shared foundation** all their teams build upon, but individual teams should have **control over their project-specific needs**
-- `JSON` **is a terrible configuration format**.
-  - `TypeScript` is the ideal format to deliver suggestions, type checking & good code editor integration with documentation hints.
-  - Explain your configuration with comments
-  - Prefer `.mjs` with `jsdoc` comments when `.ts` is not an option (_but think why `.ts` is not?_)
-  - Prefer `.cjs` with `jsdoc` comments when `.mjs` is not an option (_but think why `.ts` is not?_)
-  - If there really isn't a way not to use anything else but `JSON`, then use json schema to validate it and enforce it using a tool like `eslint` that has good code editor support
-- AI is just another integration point: platform/runtime/tool.
+## What I work on
+
+- **AI coding agents and test automation.** I guided agents through a migration of thousands of end-to-end tests from Cypress to Playwright and integrated an agent into CI to repair failing tests. Required checks still run if the agent stops early.
+- **Build and delivery infrastructure.** I build GitHub Actions workflows for TypeScript monorepos and work on the Docker images and runners that execute them. I cut production build time by more than half and used shared caching to reduce runner time.
+- **Frontend architecture and performance.** I led a phased migration from Angular to React with server-side rendering. Coralogix real user monitoring showed 5x to 10x gains in First Contentful Paint and Largest Contentful Paint on migrated screens.
+
+## Open source
+
+I’m the lead maintainer of [Breakproof](https://github.com/YotpoLtd/breakproof-base-monorepo), an open-source monorepo template. It gives teams a shared starting point for builds, tests and releases while letting them configure and upgrade each tool independently.
+
+I’m also looking for funding for [my other open-source projects](https://github.com/antitoxic?tab=repositories).
+
+## A few things I believe
+
+- A good architecture lets you replace one piece while the rest of the team keeps shipping.
+- Engineers should be able to inspect and change the configuration behind a build. I prefer TypeScript for configuration because the editor can explain the options as you type.
+- An AI agent can propose a fix. The pipeline should be able to verify it independently.
+
+## Talks and interviews
+
+- [Making Monorepos Breakproof · JavaScript Jabber](https://www.youtube.com/watch?v=NinguUAIq7c) · [Audio](https://open.spotify.com/episode/5PXTuXCnlUDowuV0FGT0vq)
+- [Writing Software That Lasts · DEV.BG](https://dev.bg/event/writing-software-that-lasts-the-breakproof-dev-monorepo-template/)
+- [Being a Staff Engineer · Look Who We Found](https://youtu.be/7ojno1b4weQ)
+- [The people behind projects · Astea Conference, covered by TechNews](https://technews.bg/article-116664.html)
+- [Civic hacking · OpenFest](https://www.openfest.org/2014/en/schedule/#lecture-68)
+
+I also co-founded [Obshtestvo.bg](https://www.obshtestvo.bg/), a civic technology nonprofit working to make Bulgarian public services easier to use. [Bulgarian National Television](https://bnt.bg/bg/a/barza-i-udobna-vrazka-mezhdu-darzhavata-i-grazhdanite) interviewed me about the work, and [Darik Radio](https://darik.bg/anton-stoichev-ot-obstestvo-bg-razbiva-burokraciata) included me in Bulgaria’s 40 Under 40.
+
+Outside software, I’m interested in starting small local businesses and in the overlap between Japandi and Mediterranean interior design.
+
+[Get in touch on LinkedIn](https://www.linkedin.com/in/antonstoychev/)
